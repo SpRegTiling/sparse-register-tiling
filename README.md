@@ -1,6 +1,8 @@
-# **Warning**
+# Sparse Register Tiling
 
-We intend on creating a more accessible api for integrating the SpMM kernels into other projects and recommend waiting for that (over working with this codebase) if possible.
+> **Experimental** — For an easier way to try the kernels and run the paper’s SpMM workloads, use the [Mojo interface](https://github.com/SpRegTiling/spmm-nano-kernels-mojo). It includes a Python benchmark and sample matrices.
+
+Use this repository for the original C++ experiments and the MKL and ASpT baselines.
 
 # Building and running from source
 
